@@ -115,9 +115,12 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Phạm Thị Hồng Ngọc (bạn cùng lớp, đổi chéo ONE-PAGER)
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Trung tâm tiết kiệm được gì? | Thêm vào "Bị so với": trả 11,55 triệu so với 18 triệu lương ca tối, và ghi rõ trung tâm vẫn giữ người cho ca chuyển (30%), để không hứa tiết kiệm trọn 6,45 triệu |
+| Sao không đi qua EduManager khi họ có 1.200 trung tâm? | Thêm lại vào dòng kênh: EduManager chia 30% thì biên còn 52,7%, dưới mục tiêu 60% (channel!B18), nên để sau tháng 4 |
+| Trung tâm trả bao nhiêu một tháng? | Ghi thêm 11,55 triệu/tháng cạnh giá 5.500đ/hội thoại xong (price!B18) |
+| Tháng 1, tháng 2–3 ai làm? | Ghi người vào kế hoạch: tháng 1 founder tự đi gặp, tháng 2–3 founder + 1 người triển khai bán thời gian |
