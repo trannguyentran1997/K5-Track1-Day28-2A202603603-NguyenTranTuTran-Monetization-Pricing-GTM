@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Nguyễn Trần Tú Trân
+- Mã học viên: 2A202603603
+- Lớp: K5 - H201 - Lv 3-4 - Track 1
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Giám đốc trung tâm tiếng Anh trả từ quỹ lương ca tối (đang chi 18 triệu/tháng cho 2 tư vấn viên), 5.500đ cho mỗi hội thoại trợ lý tự xử lý xong trên Zalo OA và fanpage, khoảng 11,55 triệu/tháng một trung tâm.
+- Dòng 2 · Mỗi đơn vị có lãi không: Có, chi phí 1.821đ mỗi hội thoại xong (đủ API, retry, hạ tầng, QA, chia cho 2.100 cuộc xong) cho biên lãi gộp 66,9%, và mô hình chỉ gãy khi containment tụt dưới 57,9% (eval hiện tại 70%).
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Trợ lý nằm ngay trong Zalo OA lúc phụ huynh nhắn tin 21h30, founder tự bán vì ngân sách CAC 92,7 triệu gấp 3,7 lần chi phí chốt 25 triệu, và trung tâm tin nhờ eval containment 70%, dữ liệu không dùng huấn luyện, tin gốc vẫn ở Zalo OA của họ.
 
 | Phần | Ở đâu |
 |---|---|
