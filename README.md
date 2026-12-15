@@ -116,7 +116,7 @@ flowchart LR
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
 - Người đọc: Phạm Thị Hồng Ngọc (bạn cùng lớp, đổi chéo ONE-PAGER)
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Không (Ngọc trả lời được cả 3 câu nhưng phải hỏi lại 4 câu; đã sửa ONE-PAGER theo cả 4 câu bên dưới)
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
